@@ -14,7 +14,7 @@ Im Hopfengarten 19a
 
 ## Kontakt
 
-E-Mail: [verein@kita-auringen.de](mailto:verein@kita-auringen.de)  
+E-Mail: [verein@kindergarten-auringen.de](mailto:verein@kindergarten-auringen.de)  
 Telefon: [Telefonnummer des Vereins]
 
 ## Registereintrag
