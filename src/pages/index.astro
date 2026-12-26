@@ -1,0 +1,128 @@
+---
+import Basis from '../layouts/Basis.astro';
+import Perlentreppe from '../components/Perlentreppe.astro';
+import Perlenstab from '../components/Perlenstab.astro';
+
+const staebe25 = [10, 10, 5];
+const staebe50 = [10, 10, 10, 10, 10];
+const staebe100 = [10, 10, 10, 10, 10, 10, 10, 10, 10, 10];
+---
+
+<Basis
+  title="Förderverein Kita Auringen"
+  description="Der Förderverein der Montessori-Kindertagesstätte Auringen e.V. sammelt für die Kinder in Wiesbaden-Auringen."
+>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>Wir sammeln für die <span class="nowrap">Montessori-Kita</span> in Auringen.</h1>
+        <p>
+          Eltern und Nachbarn zahlen zusammen, was die Kinder zusätzlich brauchen. Rund 40
+          Mitglieder sind dabei.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#mitglied">Mitglied werden</a>
+          <a href="#spenden">Spenden</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <Perlentreppe />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap paar">
+      <div>
+        <h2>Das haben wir bezahlt</h2>
+        <ul class="plain-list">
+          <li>Einen großen Marktschirm für den Rädchenfahrplatz</li>
+          <li>Die Neugestaltung des Flurs nach der Renovierung</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Dafür geben wir auch Geld</h2>
+        <p>
+          Bücher für die Kita-Bibliothek, Sportmaterial für den Turnraum, Zuschüsse für Ausflüge und
+          kreative Aktionen.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mitglied">
+    <div class="wrap beitrag">
+      <div class="beitrag-text">
+        <h2>Mitglied werden</h2>
+        <p>
+          Ab 25 € im Jahr bist Du dabei. Du kannst einfach fördern oder bei Festen mithelfen.
+        </p>
+      </div>
+
+      <fieldset>
+        <legend>So sieht Dein Jahresbeitrag in Perlen aus</legend>
+        <div class="choices">
+          <label class="choice">
+            <input type="radio" name="jahresbeitrag" value="25" checked />
+            25 €
+          </label>
+          <label class="choice">
+            <input type="radio" name="jahresbeitrag" value="50" />
+            50 €
+          </label>
+          <label class="choice">
+            <input type="radio" name="jahresbeitrag" value="100" />
+            100 €
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="beispiele">
+        <div class="beispiel beispiel-25">
+          <div class="perlen">
+            {staebe25.map((anzahl) => <Perlenstab anzahl={anzahl} />)}
+          </div>
+          <p>25 € sind zwei Zehnerstäbe und ein Fünferstab.</p>
+        </div>
+        <div class="beispiel beispiel-50">
+          <div class="perlen">
+            {staebe50.map((anzahl) => <Perlenstab anzahl={anzahl} />)}
+          </div>
+          <p>50 € sind fünf Zehnerstäbe.</p>
+        </div>
+        <div class="beispiel beispiel-100">
+          <div class="perlen">
+            {staebe100.map((anzahl) => <Perlenstab anzahl={anzahl} />)}
+          </div>
+          <p>100 € sind zehn Zehnerstäbe, zusammen ein Hunderterquadrat.</p>
+        </div>
+      </div>
+
+      <div class="antrag">
+        <p>
+          <a class="button" href="https://form.typeform.com/to/GYjZPiFt">Online-Antrag ausfüllen</a>
+        </p>
+        <p>Der Antrag öffnet sich bei Typeform. Den Beitrag wählst Du dort.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="spenden">
+    <div class="wrap">
+      <h2>Spenden</h2>
+      <p>
+        Jede Spende geht direkt in unsere Projekte. Auf Wunsch stellen wir Dir eine
+        Spendenbescheinigung aus. Schreib uns dafür an{' '}
+        <a href="mailto:verein@kita-auringen.de">verein@kita-auringen.de</a>.
+      </p>
+      <h3>Überweisung</h3>
+      <p>
+        Förderverein der Montessori-Kindertagesstätte Auringen e.V.<br />
+        IBAN <span class="iban">DE51 5109 0000 0005 4599 07</span><br />
+        Wiesbadener Volksbank eG, BIC WIBADE5WXXX
+      </p>
+      <h3>PayPal</h3>
+      <p><a href="https://paypal.me/kitaauringen">paypal.me/kitaauringen</a></p>
+    </div>
+  </section>
+</Basis>

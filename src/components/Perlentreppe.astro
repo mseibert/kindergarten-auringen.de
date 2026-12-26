@@ -1,0 +1,35 @@
+---
+import Perlenstab from './Perlenstab.astro';
+
+const farben = [
+  '#C8322B',
+  '#2F8F4E',
+  '#EE8FB0',
+  '#F2CB2E',
+  '#7CC3E8',
+  '#7A5AA6',
+  '#fff',
+  '#8A5A36',
+  '#26408F',
+];
+
+const staebe = farben.map((farbe, i) => ({ anzahl: i + 1, farbe }));
+---
+
+<div class="perlentreppe" aria-hidden="true">
+  {staebe.map((stab) => <Perlenstab anzahl={stab.anzahl} farbe={stab.farbe} />)}
+</div>
+
+<style>
+  .perlentreppe {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .perlentreppe :global(svg) {
+    display: block;
+    width: auto;
+    height: clamp(1.9rem, 4vw, 3.1rem);
+  }
+</style>

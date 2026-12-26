@@ -4,20 +4,34 @@ Website des Fördervereins der Montessori-Kindertagesstätte Auringen e.V. in Wi
 
 ## Stand
 
-Das Repo ist angelegt, die Website wird noch gebaut.
+Entwurf. Suchmaschinen sind ausgesperrt, solange ENTWURF in src/layouts/Basis.astro auf true steht. Beim Veröffentlichen auch `vercel.json` löschen, denn die Datei sperrt zusätzlich das PDF.
+
+## Entwicklung
+
+Die Seite ist eine statische Astro-Seite. Voraussetzung ist pnpm.
+
+```sh
+pnpm install
+pnpm dev
+pnpm build
+```
+
+Die Texte der Unterseiten stehen in `src/pages/*.md` (Satzung, Impressum, Datenschutz). Die Startseite und die 404-Seite stehen in `src/pages/index.astro` und `src/pages/404.astro`.
+
+## Hosting
+
+Die Seite läuft bei Vercel. Jeder Merge auf `main` geht automatisch online.
 
 ## Domains
 
 - `kindergarten-auringen.de` (Hauptadresse)
-- `kindergartenauringen.de` (soll auf die Hauptadresse weiterleiten)
+- `kindergartenauringen.de` (leitet auf die Hauptadresse weiter)
 
 ## Inhalte
 
-Geplant sind mindestens die drei Dinge, auf die die Formulare des Vereins verweisen:
-
 - Mitgliedsantrag, [online ausfüllen](https://form.typeform.com/to/GYjZPiFt)
-- Anmeldung
-- Satzung
+- Kurzadressen `/antrag` und `/anmeldung`, beide führen zum Mitgliedsantrag
+- Satzung, als Text und als PDF (`public/satzung.pdf`)
 
 ## Öffentliches Repo
 

@@ -1,0 +1,36 @@
+---
+interface Props {
+  anzahl: number;
+  farbe?: string;
+}
+
+const { anzahl, farbe = 'var(--gold)' } = Astro.props;
+const istWeiss = farbe === '#fff';
+const breite = anzahl * 20;
+const perlen = Array.from({ length: anzahl }, (_, i) => i);
+---
+
+<svg
+  class="perlenstab"
+  xmlns="http://www.w3.org/2000/svg"
+  width={breite}
+  height="20"
+  viewBox={`0 0 ${breite} 20`}
+  aria-hidden="true"
+  focusable="false"
+>
+  <line x1="0" y1="10" x2={breite} y2="10" stroke="#1E2A5A" stroke-width="1" opacity="0.35" />
+  {perlen.map((i) => (
+    <g>
+      <circle
+        cx={i * 20 + 10}
+        cy="10"
+        r={istWeiss ? 9.25 : 10}
+        fill={farbe}
+        stroke={istWeiss ? '#9aa4a0' : 'none'}
+        stroke-width={istWeiss ? '1.5' : '0'}
+      />
+      <circle cx={i * 20 + 6.5} cy="6.5" r="2.6" fill="#fff" opacity="0.55" />
+    </g>
+  ))}
+</svg>
