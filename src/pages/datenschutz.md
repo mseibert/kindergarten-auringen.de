@@ -6,7 +6,7 @@ description: Welche Daten diese Website verarbeitet
 
 ## Wer verantwortlich ist
 
-Förderverein der Montessori-Kindertagesstätte Auringen e.V., Im Hopfengarten 19a, 65207 Wiesbaden, [verein@kita-auringen.de](mailto:verein@kita-auringen.de)
+Förderverein der Montessori-Kindertagesstätte Auringen e.V., Im Hopfengarten 19a, 65207 Wiesbaden, [verein@kindergarten-auringen.de](mailto:verein@kindergarten-auringen.de)
 
 ## Wenn Du diese Website besuchst
 
