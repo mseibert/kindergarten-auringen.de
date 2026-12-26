@@ -4,7 +4,7 @@ title: Satzung
 description: Satzung des Fördervereins der Montessori-Kindertagesstätte Auringen e.V. vom 14.12.2021
 ---
 
-Fassung vom 14.12.2021
+Fassung vom 14.12.2021. [Satzung als PDF öffnen](/satzung.pdf)
 
 ## § 1 Name und Sitz
 

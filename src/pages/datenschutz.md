@@ -14,7 +14,7 @@ Diese Website setzt keine Cookies und misst keine Besuche. Schriften und Bilder 
 
 Damit die Seite bei Dir ankommt, verarbeitet unser Hosting-Anbieter technische Daten wie Deine IP-Adresse und den Zeitpunkt des Aufrufs. Rechtsgrundlage ist unser berechtigtes Interesse, die Website sicher zu betreiben (Art. 6 Abs. 1 lit. f DSGVO).
 
-[Hosting-Anbieter und Speicherdauer]
+Unser Hosting-Anbieter ist Vercel Inc., 440 N Barranca Ave, Covina, CA 91723, USA. Dabei können Daten in die USA übertragen werden. Vercel ist nach dem Datenschutzrahmen zwischen der EU und den USA (Data Privacy Framework) zertifiziert. Wie lange Vercel Daten speichert, steht in der [Datenschutzerklärung von Vercel](https://vercel.com/legal/privacy-policy).
 
 ## Wenn Du Mitglied wirst
 

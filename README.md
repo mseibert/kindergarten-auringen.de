@@ -18,10 +18,14 @@ pnpm build
 
 Die Texte der Unterseiten stehen in `src/pages/*.md` (Satzung, Impressum, Datenschutz). Die Startseite und die 404-Seite stehen in `src/pages/index.astro` und `src/pages/404.astro`.
 
+## Hosting
+
+Die Seite läuft bei Vercel. Jeder Merge auf `main` geht automatisch online.
+
 ## Domains
 
 - `kindergarten-auringen.de` (Hauptadresse)
-- `kindergartenauringen.de` (soll auf die Hauptadresse weiterleiten)
+- `kindergartenauringen.de` (leitet auf die Hauptadresse weiter)
 
 ## Inhalte
 
@@ -29,7 +33,7 @@ Geplant sind mindestens die drei Dinge, auf die die Formulare des Vereins verwei
 
 - Mitgliedsantrag, [online ausfüllen](https://form.typeform.com/to/GYjZPiFt)
 - Anmeldung
-- Satzung
+- Satzung, als Text und als PDF (`public/satzung.pdf`)
 
 ## Öffentliches Repo
 
