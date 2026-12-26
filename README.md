@@ -36,3 +36,7 @@ Die Seite läuft bei Vercel. Jeder Merge auf `main` geht automatisch online.
 ## Öffentliches Repo
 
 Alles hier ist für jeden lesbar. Mitgliederdaten, private Adressen, Zugangsdaten und Fotos von Kindern gehören nicht hinein.
+
+## Ändern per Telegram
+
+Berechtigte Personen können die Seite über den Telegram-Bot @auringenbot ändern. Der Bot legt einen Entwurf auf einem Zweig `agent/kita-...` an und veröffentlicht erst nach ausdrücklichem Ja und grüner Prüfung "PR Build".
