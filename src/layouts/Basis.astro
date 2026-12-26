@@ -1,0 +1,58 @@
+---
+import '@fontsource/andika/400.css';
+import '@fontsource/andika/700.css';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const ENTWURF = true;
+const seitentitel =
+  title === 'Förderverein Kita Auringen' ? title : `${title} | Förderverein Kita Auringen`;
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{seitentitel}</title>
+    <meta name="description" content={description} />
+    {ENTWURF && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="site-title" href="/">Förderverein Kita Auringen</a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="/#mitglied">Mitglied werden</a>
+          <a href="/#spenden">Spenden</a>
+          <a href="/satzung/">Satzung</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inhalt">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <p>Förderverein der Montessori-Kindertagesstätte Auringen e.V.</p>
+          <p>Im Hopfengarten 19a, 65207 Wiesbaden</p>
+        </div>
+        <nav class="footer-nav" aria-label="Rechtliches">
+          <a href="/impressum/">Impressum</a>
+          <a href="/datenschutz/">Datenschutz</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -4,7 +4,19 @@ Website des Fördervereins der Montessori-Kindertagesstätte Auringen e.V. in Wi
 
 ## Stand
 
-Das Repo ist angelegt, die Website wird noch gebaut.
+Entwurf. Suchmaschinen sind ausgesperrt, solange ENTWURF in src/layouts/Basis.astro auf true steht.
+
+## Entwicklung
+
+Die Seite ist eine statische Astro-Seite. Voraussetzung ist pnpm.
+
+```sh
+pnpm install
+pnpm dev
+pnpm build
+```
+
+Die Texte der Unterseiten stehen in `src/pages/*.md` (Satzung, Impressum, Datenschutz). Die Startseite und die 404-Seite stehen in `src/pages/index.astro` und `src/pages/404.astro`.
 
 ## Domains
 
