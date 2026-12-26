@@ -60,7 +60,7 @@ const staebe100 = [10, 10, 10, 10, 10, 10, 10, 10, 10, 10];
       </div>
 
       <fieldset>
-        <legend>Dein Jahresbeitrag</legend>
+        <legend>So sieht Dein Jahresbeitrag in Perlen aus</legend>
         <div class="choices">
           <label class="choice">
             <input type="radio" name="jahresbeitrag" value="25" checked />
@@ -80,19 +80,19 @@ const staebe100 = [10, 10, 10, 10, 10, 10, 10, 10, 10, 10];
       <div class="beispiele">
         <div class="beispiel beispiel-25">
           <div class="perlen">
-            {staebe25.map((anzahl) => <Perlenstab anzahl={anzahl} farbe="var(--gold)" />)}
+            {staebe25.map((anzahl) => <Perlenstab anzahl={anzahl} />)}
           </div>
           <p>25 € sind zwei Zehnerstäbe und ein Fünferstab.</p>
         </div>
         <div class="beispiel beispiel-50">
           <div class="perlen">
-            {staebe50.map((anzahl) => <Perlenstab anzahl={anzahl} farbe="var(--gold)" />)}
+            {staebe50.map((anzahl) => <Perlenstab anzahl={anzahl} />)}
           </div>
           <p>50 € sind fünf Zehnerstäbe.</p>
         </div>
         <div class="beispiel beispiel-100">
           <div class="perlen">
-            {staebe100.map((anzahl) => <Perlenstab anzahl={anzahl} farbe="var(--gold)" />)}
+            {staebe100.map((anzahl) => <Perlenstab anzahl={anzahl} />)}
           </div>
           <p>100 € sind zehn Zehnerstäbe, zusammen ein Hunderterquadrat.</p>
         </div>

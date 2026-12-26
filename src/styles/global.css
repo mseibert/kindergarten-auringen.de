@@ -66,7 +66,7 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 3px solid var(--gold);
+  outline: 3px solid var(--tinte);
   outline-offset: 3px;
   border-radius: 0.25rem;
 }
@@ -221,7 +221,9 @@ a:hover {
     grid-column: 2;
     grid-row: 1 / span 3;
   }
+}
 
+@media (min-width: 900px) {
   .beitrag .perlen svg {
     height: 2.2rem;
   }
@@ -287,6 +289,10 @@ a:hover {
 
 .choice input:checked {
   accent-color: var(--papier);
+}
+
+.choice input:checked:focus-visible {
+  outline-color: var(--gold);
 }
 
 .choice:has(input:checked) {
@@ -378,14 +384,4 @@ a:hover {
 
 .prose p {
   margin-bottom: 1rem;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
 }

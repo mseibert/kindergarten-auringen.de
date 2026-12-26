@@ -5,7 +5,7 @@ interface Props {
 }
 
 const { anzahl, farbe = 'var(--gold)' } = Astro.props;
-const istWeiss = farbe.toLowerCase() === '#fff' || farbe.toLowerCase() === '#ffffff';
+const istWeiss = farbe === '#fff';
 const breite = anzahl * 20;
 const perlen = Array.from({ length: anzahl }, (_, i) => i);
 ---
