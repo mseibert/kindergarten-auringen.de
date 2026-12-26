@@ -12,7 +12,7 @@ Im Hopfengarten 19a
 
 [Namen der aktuellen Vorstandsmitglieder]
 
-## Kontakt
+## So erreichen Sie uns
 
 E-Mail: [verein@kita-auringen.de](mailto:verein@kita-auringen.de)  
 Telefon: [Telefonnummer des Vereins]
