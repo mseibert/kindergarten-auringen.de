@@ -30,7 +30,7 @@ Die Seite läuft bei Vercel. Jeder Merge auf `main` geht automatisch online.
 ## Inhalte
 
 - Mitgliedsantrag, [online ausfüllen](https://form.typeform.com/to/GYjZPiFt)
-- Kurzadressen `/antrag` und `/anmeldung`, beide führen zum Mitgliedsantrag
+- Kurzadressen wie auf den gedruckten Formularen: `/antrag` öffnet den Papierantrag (`public/mitgliedsantrag.pdf`), `/anmeldung` den Online-Antrag
 - Satzung, als Text und als PDF (`public/satzung.pdf`)
 
 ## Öffentliches Repo
