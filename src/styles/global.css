@@ -94,7 +94,7 @@ a:hover {
 }
 
 .site-header {
-  padding-block: 1.25rem;
+  padding-block: 0.75rem;
 }
 
 .site-header .wrap {
@@ -106,9 +106,13 @@ a:hover {
 }
 
 .site-title {
-  font-weight: 700;
-  text-decoration: none;
-  font-size: 1.125rem;
+  display: block;
+}
+
+.site-title img {
+  display: block;
+  height: auto;
+  width: clamp(9.5rem, 22vw, 12.5rem);
 }
 
 .site-nav {
