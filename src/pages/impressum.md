@@ -15,7 +15,7 @@ Im Hopfengarten 19a
 ## Kontakt
 
 E-Mail: [verein@kindergarten-auringen.de](mailto:verein@kindergarten-auringen.de)  
-Telefon: [Telefonnummer des Vereins]
+Telefon: 0611 000000
 
 ## Registereintrag
 
