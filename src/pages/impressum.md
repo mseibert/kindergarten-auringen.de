@@ -10,7 +10,8 @@ Im Hopfengarten 19a
 
 ## Vertreten durch den Vorstand
 
-[Namen der aktuellen Vorstandsmitglieder]
+Max Mustermann (1. Vorsitz)  
+Erika Beispiel (Kasse)
 
 ## Kontakt
 
