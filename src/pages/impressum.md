@@ -10,7 +10,9 @@ Im Hopfengarten 19a
 
 ## Vertreten durch den Vorstand
 
-[Namen der aktuellen Vorstandsmitglieder]
+Matthias Scholze (1. Vorsitz)  
+André Dick (2. Vorsitz)  
+Petra Fösken (Kasse)
 
 ## Kontakt
 
