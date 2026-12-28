@@ -4,7 +4,7 @@ Website des Fördervereins der Montessori-Kindertagesstätte Auringen e.V. in Wi
 
 ## Stand
 
-Entwurf. Suchmaschinen sind ausgesperrt, solange ENTWURF in src/layouts/Basis.astro auf true steht. Beim Veröffentlichen auch `vercel.json` löschen, denn die Datei sperrt zusätzlich das PDF.
+Die Seite ist veröffentlicht und darf von Suchmaschinen indexiert werden.
 
 ## Entwicklung
 
